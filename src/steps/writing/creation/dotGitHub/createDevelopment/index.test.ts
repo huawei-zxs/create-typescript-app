@@ -400,4 +400,11 @@ Def 456.
 			"
 		`);
 	});
+	it("reads the existing .github/DEVELOPMENT.md file to preserve its sections", async () => {
+		mockReadFileSafe.mockResolvedValue("");
+
+		await createDevelopment(options);
+
+		expect(mockReadFileSafe).toHaveBeenCalledWith(".github/DEVELOPMENT.md", "");
+	});
 });

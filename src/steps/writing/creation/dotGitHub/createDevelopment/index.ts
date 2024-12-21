@@ -12,7 +12,7 @@ const headingAliases = new Map([
 ]);
 
 export async function createDevelopment(options: Options) {
-	const existingContents = await readFileSafe(".github/DEVELOPMENT.md", "");
+	const existingContents = await readFileSafe("DEVELOPMENT.md", "");
 
 	const newSections = {
 		"## Building": `Run [**tsup**](https://tsup.egoist.dev) locally to build source files from \`src/\` into output files in \`lib/\`:
