@@ -193,6 +193,19 @@ const optionsBaseline: Options = {
 };
 
 describe("createStructure", () => {
+	it("keeps the tsup output directory in sync with the package.json entry point", async () => {
+		const structure = await createStructure(optionsBaseline, false);
+
+		const tsupConfig = structure["tsup.config.ts"];
+		const packageJson = JSON.parse(structure["package.json"]) as {
+			main: string;
+		};
+
+		const outDir = tsupConfig.match(/outDir: "([^"]+)"/)?.[1];
+
+		expect(packageJson.main).toBe(`./${outDir}/index.js`);
+	});
+
 	describe.each(["minimal", "common", "everything"])("base %s", () => {
 		it("matches current and next", async () => {
 			const optionsNext = {
