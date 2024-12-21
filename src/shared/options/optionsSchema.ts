@@ -54,7 +54,6 @@ export const optionsSchemaShape = {
 	owner: z.string().optional(),
 	preserveGeneratedFrom: z.boolean().optional(),
 	repository: z.string().optional(),
-	skipAllContributorsApi: z.boolean().optional(),
 	skipGitHubApi: z.boolean().optional(),
 	skipInstall: z.boolean().optional(),
 	skipRemoval: z.boolean().optional(),

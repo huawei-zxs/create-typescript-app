@@ -87,7 +87,6 @@ export interface Options {
 	owner: string;
 	preserveGeneratedFrom?: boolean;
 	repository: string;
-	skipAllContributorsApi?: boolean;
 	skipGitHubApi?: boolean;
 	skipInstall?: boolean;
 	skipRemoval?: boolean;

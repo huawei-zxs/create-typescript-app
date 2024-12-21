@@ -610,6 +610,48 @@ describe("readOptions", () => {
 		});
 	});
 
+	it("uses --skip-all-contributors-api when provided on the CLI", async () => {
+		mockAugmentOptionsWithExcludes.mockImplementation((options: Options) => ({
+			...emptyOptions,
+			...mockOptions,
+			...options,
+		}));
+		mockGetPrefillOrPromptedOption.mockImplementation(() => ({
+			value: "mock",
+		}));
+		mockEnsureRepositoryExists.mockResolvedValue({
+			octokit: undefined,
+			repository: mockOptions.repository,
+		});
+
+		expect(
+			await readOptions(
+				["--base", mockOptions.base, "--skip-all-contributors-api"],
+				"create",
+			),
+		).toStrictEqual({
+			cancelled: false,
+			octokit: undefined,
+			options: {
+				...emptyOptions,
+				...mockOptions,
+				access: "public",
+				description: "mock",
+				directory: "mock",
+				email: {
+					github: "mock",
+					npm: "mock",
+				},
+				guide: undefined,
+				logo: undefined,
+				mode: "create",
+				owner: "mock",
+				skipAllContributorsApi: true,
+				title: "mock",
+			},
+		});
+	});
+
 	it("uses values when provided on the CLI", async () => {
 		mockReadPackageData.mockImplementationOnce(() => ({}));
 		mockGetPrefillOrPromptedOption.mockImplementation(
