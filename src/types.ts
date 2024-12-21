@@ -1,4 +1,4 @@
-export interface GreetOptions {
+interface GreetOptions {
 	logger?: (message: string) => void;
 	message: string;
 	times?: number;
