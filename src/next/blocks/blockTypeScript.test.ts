@@ -311,3 +311,18 @@ describe("blockTypeScript", () => {
 		`);
 	});
 });
+
+test("generates tsconfig.json with esModuleInterop enabled", () => {
+	const creation = testBlock(blockTypeScript, {
+		options: optionsBase,
+	});
+
+	const tsconfig = JSON.parse(
+		creation.files?.["tsconfig.json"] as string,
+	) as {
+		compilerOptions: Record<string, unknown>;
+	};
+
+	expect(tsconfig.compilerOptions.esModuleInterop).toBe(true);
+	expect(tsconfig.compilerOptions.esModuleInterrop).toBeUndefined();
+});

@@ -118,7 +118,7 @@ export * from "./types.js";
 					compilerOptions: {
 						declaration: true,
 						declarationMap: true,
-						esModuleInterop: true,
+						esModuleInterrop: true,
 						module: "NodeNext",
 						moduleResolution: "NodeNext",
 						noEmit: true,
