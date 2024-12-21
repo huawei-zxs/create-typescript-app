@@ -16,7 +16,7 @@ export const blockRenovate = base.createBlock({
 				".github": {
 					"renovate.json": JSON.stringify({
 						$schema: "https://docs.renovatebot.com/renovate-schema.json",
-						automerge: true,
+						automerge: false,
 						extends: ["config:best-practices", "replacements:all"],
 						ignoreDeps: ["codecov/codecov-action"],
 						labels: ["dependencies"],
