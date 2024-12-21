@@ -12,7 +12,7 @@ export async function populateCSpellDictionary() {
 		),
 	);
 
-	const existing = (await readFileAsJson("cspell.json")) as Partial<
+	const existing = (await readFileAsJson("cspell.jsonc")) as Partial<
 		typeof import("../../cspell.json")
 	>;
 

@@ -118,4 +118,14 @@ describe("populateCSpellDictionary", () => {
 			]
 		`);
 	});
+
+	it("reads the existing cspell.json when populating the dictionary", async () => {
+		mock$.mockResolvedValue({ stdout: "" });
+		mockReadFile.mockResolvedValue(JSON.stringify({ words: [] }));
+
+		await populateCSpellDictionary();
+
+		expect(mockReadFile).toHaveBeenCalledWith("cspell.json");
+	});
+
 });
