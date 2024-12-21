@@ -207,7 +207,7 @@ export default defineConfig({
 			include: ${includeText},
 			reporter: ["html", "lcov"],
 		},
-		exclude: [${excludeText.slice(1, excludeText.length - 1)}, "node_modules"],
+		exclude: [${includeText.slice(1, includeText.length - 1)}, "node_modules"],
 		setupFiles: ["console-fail-test/setup"],
 	},
 });
