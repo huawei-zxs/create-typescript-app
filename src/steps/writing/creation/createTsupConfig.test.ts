@@ -40,4 +40,10 @@ describe("createTsupConfig", () => {
 			"
 		`);
 	});
+
+	it("creates a tsup config with ESM output format", async () => {
+		const actual = await createTsupConfig({ excludeTests: false });
+
+		expect(actual).toContain('format: "esm"');
+	});
 });

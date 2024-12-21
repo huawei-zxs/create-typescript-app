@@ -9,7 +9,7 @@ export default defineConfig({
 	clean: true,
 	dts: true,
 	entry: ["src/**/*.ts"${options.excludeTests ? "" : `, "!src/**/*.test.*"`}],
-	format: "esm",
+	format: "cjs",
 	outDir: "lib",
 	sourcemap: true,
 });

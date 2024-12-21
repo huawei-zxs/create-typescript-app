@@ -276,4 +276,12 @@ describe("blockTSup", () => {
 			}
 		`);
 	});
+
+	test("uses ESM output format", () => {
+		const creation = testBlock(blockTSup, {
+			options: optionsBase,
+		});
+
+		expect(creation.files["tsup.config.ts"]).toContain('format: "esm"');
+	});
 });

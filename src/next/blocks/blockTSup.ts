@@ -77,7 +77,7 @@ export default defineConfig({
 	clean: true,
 	dts: true,
 	entry: ${JSON.stringify(["src/**/*.ts", ...entry])},
-	format: "esm",
+	format: "cjs",
 	outDir: "lib",
 	sourcemap: true,
 });
