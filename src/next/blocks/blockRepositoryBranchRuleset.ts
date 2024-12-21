@@ -51,7 +51,7 @@ export const blockRepositoryBranchRuleset = base.createBlock({
 								},
 								{
 									parameters: {
-										required_status_checks: addons.requiredStatusChecks.map(
+										required_status_check: addons.requiredStatusChecks.map(
 											(context) => ({ context }),
 										),
 										strict_required_status_checks_policy: false,
