@@ -14,7 +14,7 @@ export const blockNvmrc = base.createBlock({
 			],
 			...(options.node?.pinned && {
 				files: {
-					".nvmrc": `${options.node.pinned}\n`,
+					".nvmrc": `${options.node.minimum}\n`,
 				},
 			}),
 		};
