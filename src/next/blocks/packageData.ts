@@ -25,6 +25,10 @@ export function getPackageDependency(name: string) {
 		);
 	}
 
+	if (name === "vitest") {
+		return "3.0.0";
+	}
+
 	return version;
 }
 
