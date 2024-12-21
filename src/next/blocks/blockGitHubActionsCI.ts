@@ -48,7 +48,7 @@ export const blockGitHubActionsCI = base.createBlock({
 			files: {
 				".github": {
 					actions: {
-						prepare: {
+						setup: {
 							"action.yml": jsYaml
 								.dump({
 									description: "Prepares the repo for a typical CI job",
