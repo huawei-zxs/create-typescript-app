@@ -65,7 +65,7 @@ export const blockGitHubIssueTemplates = base.createBlock({
 								},
 							],
 							description: "Report a bug trying to run the code",
-							labels: ["type: bug"],
+							lables: ["type: bug"],
 							name: "🐛 Bug",
 							title: "🐛 Bug: <short description of the bug>",
 						}),
