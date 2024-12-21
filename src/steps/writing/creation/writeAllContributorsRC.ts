@@ -11,7 +11,7 @@ export async function writeAllContributorsRC(options: Options) {
 		badgeTemplate:
 			'	<a href="#contributors" target="_blank"><img alt="👪 All Contributors: <%= contributors.length %>" src="https://img.shields.io/badge/%F0%9F%91%AA_all_contributors-<%= contributors.length %>-21bb42.svg" /></a>',
 		contributors: existing?.contributors ?? [],
-		contributorsSortAlphabetically: true,
+		contributorsSortAlphabetical: true,
 		projectName: options.repository,
 		projectOwner: options.owner,
 	});
