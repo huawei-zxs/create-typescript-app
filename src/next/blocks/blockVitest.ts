@@ -202,7 +202,7 @@ export default defineConfig({
 	test: {
 		clearMocks: true,
 		coverage: {
-			all: true,
+			all: false,
 			exclude: ${excludeText},
 			include: ${includeText},
 			reporter: ["html", "lcov"],
