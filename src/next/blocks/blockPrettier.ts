@@ -101,7 +101,7 @@ pnpm format --write
 					.join("\n"),
 				".prettierrc.json": JSON.stringify({
 					$schema: "http://json.schemastore.org/prettierrc",
-					...(overrides.length && { overrides: overrides.sort() }),
+					...(overrides.length && { override: overrides.sort() }),
 					...(plugins.length && { plugins: plugins.sort() }),
 					useTabs: true,
 				}),
