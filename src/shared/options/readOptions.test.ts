@@ -777,4 +777,31 @@ describe("readOptions", () => {
 			]
 		`);
 	});
+
+	it("derives a title case title from the repository when no title is provided", async () => {
+		mockDetectEmailRedundancy.mockReturnValue(false);
+		mockGetPrefillOrPromptedOption.mockImplementation(
+			async ({ getDefaultValue }: GetPrefillOrPromptedOptionOptions) => ({
+				value: (await getDefaultValue?.()) ?? "mock",
+			}),
+		);
+		mockEnsureRepositoryExists.mockResolvedValue({
+			octokit: undefined,
+			repository: "my-cool-repository",
+		});
+		mockAugmentOptionsWithExcludes.mockImplementation(
+			(options: Options) => options,
+		);
+
+		const actual = await readOptions(["--offline"], "create");
+
+		expect(actual).toStrictEqual({
+			cancelled: false,
+			octokit: undefined,
+			options: expect.objectContaining({
+				title: "My Cool Repository",
+			}),
+		});
+	});
+
 });

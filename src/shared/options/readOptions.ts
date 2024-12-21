@@ -1,7 +1,7 @@
 import { parseArgs } from "node:util";
 import { Octokit } from "octokit";
 import { octokitFromAuth } from "octokit-from-auth";
-import { titleCase } from "title-case";
+import titleCase from "title-case";
 import { z } from "zod";
 
 import { withSpinner } from "../cli/spinners.js";
