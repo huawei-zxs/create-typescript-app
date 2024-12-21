@@ -10,7 +10,7 @@ export async function createKnipConfig() {
 	return await formatJson({
 		$schema: `https://unpkg.com/knip@${existingPackageJson?.devDependencies?.knip ?? "latest"}/schema.json`,
 		entry: ["src/index.ts!"],
-		ignoreExportsUsedInFile: {
+		ignoreExportsUsedInFiles: {
 			interface: true,
 			type: true,
 		},
