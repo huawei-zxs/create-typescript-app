@@ -119,7 +119,7 @@ export * from "./types.js";
 						declaration: true,
 						declarationMap: true,
 						esModuleInterop: true,
-						module: "NodeNext",
+						module: "ESNext",
 						moduleResolution: "NodeNext",
 						noEmit: true,
 						resolveJsonModule: true,

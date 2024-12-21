@@ -310,4 +310,16 @@ describe("blockTypeScript", () => {
 			}
 		`);
 	});
+
+	test("generates a tsconfig.json with NodeNext module resolution", () => {
+		const creation = testBlock(blockTypeScript, {
+			options: optionsBase,
+		});
+		const tsconfig = JSON.parse(creation.files?.["tsconfig.json"] ?? "{}") as {
+			compilerOptions?: { module?: string; moduleResolution?: string };
+		};
+
+		expect(tsconfig.compilerOptions?.module).toBe("NodeNext");
+		expect(tsconfig.compilerOptions?.moduleResolution).toBe("NodeNext");
+	});
 });
