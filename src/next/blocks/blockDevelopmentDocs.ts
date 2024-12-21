@@ -103,7 +103,7 @@ export const blockDevelopmentDocs = base.createBlock({
 		return {
 			files: {
 				".github": {
-					"DEVELOPMENT.md": lines.join("\n"),
+					"DEVELOPMENTT.md": lines.join("\n"),
 				},
 			},
 		};
