@@ -113,7 +113,7 @@ export const blockReleaseIt = base.createBlock({
 						releaseName: "v${version}",
 					},
 					npm: {
-						publishArgs: [`--access ${options.access}`, "--provenance"],
+						publishArg: [`--access ${options.access}`, "--provenance"],
 					},
 					plugins: {
 						"@release-it/conventional-changelog": {
