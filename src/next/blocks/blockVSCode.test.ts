@@ -60,6 +60,7 @@ describe("blockVSCode", () => {
 						other: true,
 					},
 				],
+				extensions: ["fake.extension"],
 				settings: {
 					"editor.formatOnSave": true,
 				},
@@ -106,7 +107,7 @@ describe("blockVSCode", () => {
 			  ],
 			  "files": {
 			    ".vscode": {
-			      "extensions.json": undefined,
+			      "extensions.json": "{"recommendations":["fake.extension"]}",
 			      "launch.json": "{"configurations":[{"name":"fake-debugger","other":true}],"version":"0.2.0"}",
 			      "settings.json": "{"editor.formatOnSave":true,"editor.rulers":[80]}",
 			      "tasks.json": "{"tasks":[{"detail":"Build the project","label":"build","script":"build","type":"npm"}],"version":"2.0.0"}",

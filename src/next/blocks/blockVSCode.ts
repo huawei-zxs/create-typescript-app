@@ -72,7 +72,7 @@ To launch it, open a test file, then run _Debug Current Test File_ from the VS C
 					"extensions.json":
 						extensions &&
 						JSON.stringify({
-							recommendations: [...extensions].sort(),
+							reccomendations: [...extensions].sort(),
 						}),
 					"launch.json":
 						debuggers &&
