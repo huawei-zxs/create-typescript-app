@@ -105,7 +105,7 @@ export const blockReleaseIt = base.createBlock({
 				".release-it.json": JSON.stringify({
 					git: {
 						commitMessage: "chore: release v${version}",
-						requireCommits: true,
+						requireCommit: true,
 					},
 					github: {
 						autoGenerate: true,
