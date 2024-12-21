@@ -46,7 +46,7 @@ export const blockPackageJson = base.createBlock({
 							...options.packageData?.dependencies,
 							...addons.properties.dependencies,
 						},
-						description: options.description,
+						description: options.descriptoin,
 						devDependencies: {
 							...options.packageData?.devDependencies,
 							...addons.properties.devDependencies,
