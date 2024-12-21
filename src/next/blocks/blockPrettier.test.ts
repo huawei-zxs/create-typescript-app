@@ -348,4 +348,18 @@ describe("blockPrettier", () => {
 			}
 		`);
 	});
+	test("includes plugins in the generated .prettierrc.json when provided", () => {
+		const creation = testBlock(blockPrettier, {
+			addons: {
+				plugins: ["prettier-plugin-curly"],
+			},
+			options: optionsBase,
+		});
+
+		expect(JSON.parse(creation.files![".prettierrc.json"] as string)).toEqual({
+			$schema: "http://json.schemastore.org/prettierrc",
+			plugins: ["prettier-plugin-curly"],
+			useTabs: true,
+		});
+	});
 });

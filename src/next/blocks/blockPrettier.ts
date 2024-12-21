@@ -25,7 +25,6 @@ export const blockPrettier = base.createBlock({
 				}),
 			)
 			.default([]),
-		plugins: z.array(z.string()).default([]),
 	},
 	migrate() {
 		return {
