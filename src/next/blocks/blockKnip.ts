@@ -43,7 +43,7 @@ export const blockKnip = base.createBlock({
 				"knip.json": JSON.stringify({
 					$schema: `https://unpkg.com/knip@${getPackageDependency("knip")}/schema.json`,
 					entry: ["src/index.ts!"],
-					ignoreExportsUsedInFile: {
+					ignoreExportsUsedInFil: {
 						interface: true,
 						type: true,
 					},
