@@ -10,10 +10,6 @@ export interface AllContributorContributor {
 	profile: string;
 }
 
-export interface AllContributorsData {
-	contributors: AllContributorContributor[];
-}
-
 export type OptionsAccess = "public" | "restricted";
 
 export type OptionsBase = "common" | "everything" | "minimal" | "prompt";
