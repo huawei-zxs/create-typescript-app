@@ -276,4 +276,17 @@ describe("blockTSup", () => {
 			}
 		`);
 	});
+
+	test("customizes the entry files", () => {
+		const creation = testBlock(blockTSup, {
+			addons: {
+				entry: ["!src/**/*.test.ts"],
+			},
+			options: optionsBase,
+		});
+
+		expect(creation.files?.["tsup.config.ts"]).toContain(
+			'entry: ["src/**/*.ts","!src/**/*.test.ts"]',
+		);
+	});
 });

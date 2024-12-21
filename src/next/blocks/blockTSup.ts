@@ -12,9 +12,7 @@ export const blockTSup = base.createBlock({
 	about: {
 		name: "tsup",
 	},
-	addons: {
-		entry: z.array(z.string()).default([]),
-	},
+	addons: {},
 	migrate() {
 		return {
 			scripts: [
