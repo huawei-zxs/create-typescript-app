@@ -8,7 +8,9 @@ vi.mock("node:module", () => ({
 			"package-dep": "0.0.2",
 		},
 		devDependencies: {
+			"@vitest/coverage-v8": "2.1.8",
 			"package-dev-dep": "0.0.1",
+			vitest: "2.1.8",
 		},
 	}),
 }));
@@ -32,5 +34,11 @@ describe("packageData", () => {
 		expect(act).toThrowError(
 			"package-unknown is neither in package.json's dependencies nor its devDependencies.",
 		);
+	});
+
+	it("keeps vitest in lockstep with @vitest/coverage-v8", () => {
+		const actual = getPackageDependencies("@vitest/coverage-v8", "vitest");
+
+		expect(actual.vitest).toBe(actual["@vitest/coverage-v8"]);
 	});
 });

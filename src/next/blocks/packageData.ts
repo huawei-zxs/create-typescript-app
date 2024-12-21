@@ -25,6 +25,13 @@ export function getPackageDependency(name: string) {
 		);
 	}
 
+	// @vitest/coverage-v8 is published in lockstep with vitest, but it only
+	// supports vitest 1.x so far. Pin generated templates to the last known
+	// compatible vitest release until coverage-v8 adds 2.x support.
+	if (name === "vitest" && version.startsWith("2.")) {
+		return "1.6.0";
+	}
+
 	return version;
 }
 
