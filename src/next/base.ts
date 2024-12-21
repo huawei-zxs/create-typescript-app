@@ -85,7 +85,7 @@ export const base = createBase({
 	produce({ options, take }) {
 		const allContributors = lazyValue(async () => {
 			const contributions = (await take(inputFromFileJSON, {
-				filePath: ".all-contributorsrc",
+				filePath: ".all-contributorrc",
 			})) as AllContributorsData;
 
 			return contributions.contributors;
