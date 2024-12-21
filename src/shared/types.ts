@@ -59,7 +59,6 @@ export interface Options {
 	directory: string;
 	email: OptionsEmail;
 	excludeAllContributors?: boolean;
-	excludeBuild?: boolean;
 	excludeCompliance?: boolean;
 	excludeLintESLint?: boolean;
 	excludeLintJSDoc?: boolean;

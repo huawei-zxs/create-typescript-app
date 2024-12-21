@@ -15,11 +15,6 @@ export const exclusionDescriptions: Record<ExclusionKey, ExclusionDescription> =
 			label:
 				"Add all-contributors to track contributions and display them in a README.md table.",
 		},
-		excludeBuild: {
-			hint: "--exclude-build",
-			label: "Add a tsup build step to generate built output files.",
-			level: "minimal",
-		},
 		excludeCompliance: {
 			hint: "--exclude-compliance",
 			label:
