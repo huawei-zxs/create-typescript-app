@@ -120,7 +120,7 @@ export * from "./types.js";
 						declarationMap: true,
 						esModuleInterop: true,
 						module: "NodeNext",
-						moduleResolution: "NodeNext",
+						moduleResolution: "Bundler",
 						noEmit: true,
 						resolveJsonModule: true,
 						skipLibCheck: true,
