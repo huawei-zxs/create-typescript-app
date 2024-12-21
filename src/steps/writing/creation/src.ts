@@ -77,7 +77,7 @@ export async function createSrc(options: Options) {
 		),
 		"types.ts": await formatTypeScript(
 			`
-				export interface GreetOptions {
+				interface GreetOptions {
 					logger?: (message: string) => void;
 					message: string;
 					times?: number;

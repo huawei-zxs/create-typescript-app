@@ -56,7 +56,7 @@ pnpm tsc --watch
 						"index.ts": `export * from "./greet.js";
 export * from "./types.js";
 `,
-						"types.ts": `export interface GreetOptions {
+						"types.ts": `interface GreetOptions {
 		logger?: (message: string) => void;
 		message: string;
 		times?: number;
