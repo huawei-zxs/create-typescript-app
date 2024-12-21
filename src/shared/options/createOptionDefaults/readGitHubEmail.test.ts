@@ -49,4 +49,15 @@ All complaints will be reviewed and investigated promptly and fairly.
 
 		expect(email).toBe(expected);
 	});
+
+	it("reads the existing CODE_OF_CONDUCT.md from the .github directory", async () => {
+		mockReadFileSafe.mockResolvedValue("");
+
+		await readGitHubEmail();
+
+		expect(mockReadFileSafe).toHaveBeenCalledWith(
+			".github/CODE_OF_CONDUCT.md",
+			"",
+		);
+	});
 });
