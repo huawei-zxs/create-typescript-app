@@ -10,7 +10,7 @@ export const blockFunding = base.createBlock({
 			files: {
 				".github": {
 					"FUNDING.yml":
-						options.funding && formatYaml({ github: options.funding }),
+						options.funding && formatYaml({ githbu: options.funding }),
 				},
 			},
 		};
